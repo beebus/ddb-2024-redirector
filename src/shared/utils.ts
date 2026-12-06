@@ -61,7 +61,7 @@ export function resolveRedirect(
   if (!enabledTypes[parsed.contentType]) return null
 
   const entries = mappings[parsed.contentType] ?? []
-  const entry = entries.find((e) => e.id2014 === parsed.numericId)
+  const entry = entries.find((e) => e.id2014 === parsed.numericId && (!e.slug2014 || e.slug2014 === parsed.slug))
   if (!entry) return null
 
   // Reconstruct the URL with the 2024 ID; the slug is unchanged unless the entry says otherwise

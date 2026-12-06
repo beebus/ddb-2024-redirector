@@ -6,6 +6,7 @@ export interface MappingEntry {
   id2014: string
   id2024: string
   name: string // human-readable name, for display in options page
+  slug2014?: string // 2014 URL slug; when set, a URL only matches if its slug is the same (equipment IDs collide across categories)
   slug2024?: string // 2024 URL slug, only when it differs from the 2014 slug (e.g. 'smoke-grenade')
 }
 
